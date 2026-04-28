@@ -1,0 +1,11 @@
+===== Final Inventory =====
+Laptop remaining stock: 0
+Phone remaining stock: 1
+Headphones remaining stock: 5
+
+===== Final Analytics =====
+Successful Orders: 26
+Cancelled / Payment Failed Orders: 3
+Total Revenue: ₹1480000.0
+Pending Orders in Waiting Queue: 9
+Data Consistency: Maintained
